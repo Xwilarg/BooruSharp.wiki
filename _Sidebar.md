@@ -1,7 +1,15 @@
-[[Home]]
+# Intro
+
+[[Introduction]]
 
 [[Creating a new Booru]]
 
-[[Using Booru functions]]
+# Search functions
 
-[[Returns given by functions]]
+[[Post functions]]
+
+[[Tag functions]]
+
+[[Wiki functions]]
+
+[[Related functions]]
