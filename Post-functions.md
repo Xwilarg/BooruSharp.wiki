@@ -1,4 +1,4 @@
-Once you instantiated a Booru, there are various functions available:
+# The following informations allow you to interact with the posts from the Booru websites
 
 GetNbImage return the numbers of images available on the Booru given some tags.
 If no tags given, it'll return the total number of images available.
@@ -22,3 +22,10 @@ If no tags are gave, the image will be totally random.
 ```Cs
 BooruSharp.Search.SearchResult GetRandomImage(params string[] tags)
 ```
+
+BooruSharp.Search.SearchResult is a structure containing the following datas:
+
+- string fileUrl: URL to the image found
+- string previewUrl: A preview of the image found
+- BooruSharp.Search.Rating rating: the rating of the image (Safe, Questionable, Explicit)
+- string[] tags: The list of all the tags on the image
