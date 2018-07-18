@@ -27,5 +27,5 @@ BooruSharp.Search.SearchResult is a structure containing the following datas:
 
 - string fileUrl: URL to the image found
 - string previewUrl: A preview of the image found
-- BooruSharp.Search.Rating rating: the rating of the image (Safe, Questionable, Explicit)
+- BooruSharp.Search.Rating rating: the rating of the image (Safe, Questionable or Explicit)
 - string[] tags: The list of all the tags on the image
