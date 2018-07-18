@@ -1,4 +1,4 @@
-# The following informations allow you to interact with the posts from the Booru websites
+# The following information allow you to interact with the posts from the Booru websites
 
 GetNbImage return the numbers of images available on the Booru given some tags.
 If no tags given, it'll return the total number of images available.
