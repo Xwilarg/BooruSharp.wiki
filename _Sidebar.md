@@ -13,3 +13,5 @@
 [[Wiki functions]]
 
 [[Related functions]]
+
+[[Comment functions]]
