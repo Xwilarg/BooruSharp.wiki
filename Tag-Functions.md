@@ -1,4 +1,4 @@
-# The following information allow you to interact with the posts from the Booru websites
+The following information allow you to interact with the posts from the Booru websites
 
 GetTag return information about a tag given it's name or it's ID
 ```Cs
