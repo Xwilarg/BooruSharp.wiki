@@ -2,8 +2,8 @@ The following information allow you to interact with the posts from the Booru we
 
 GetTag return information about a tag given it's name or it's ID (Please make not that searching by id isn't available for all Booru.)
 ```Cs
-Search.Tag.SearchResult GetTag(string name)
-Search.Tag.SearchResult GetTag(int id)
+Task<Search.Tag.SearchResult> GetTag(string name)
+Task<Search.Tag.SearchResult> GetTag(int id)
 ```
 
 BooruSharp.Tag.SearchResult is a structure containing the following datas:
