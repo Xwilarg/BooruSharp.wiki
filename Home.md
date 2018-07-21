@@ -13,5 +13,7 @@ BooruSharp currently handle the following websites:
 - e926.net
 - sakugabooru.com
 
+If you are not sure which one to choose you might as well just use Gelbooru since it's the one having the more images.
+
 This wiki was made to explain how to use the library.
 Examples are available on the [README](https://github.com/Xwilarg/BooruSharp/blob/master/README.md)
