@@ -4,7 +4,11 @@
 
 [[Creating a new Booru]]
 
+[[Custom Booru]]
+
 # Search functions
+
+[[General functions]]
 
 [[Post functions]]
 
