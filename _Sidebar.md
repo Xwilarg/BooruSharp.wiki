@@ -1,6 +1,6 @@
 # Intro
 
-[[Introduction]]
+[[Home]]
 
 [[Creating a new Booru]]
 
