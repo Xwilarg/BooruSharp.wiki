@@ -10,3 +10,8 @@ BooruSharp currently handle the following websites:
 - rule34.xxx
 - safebooru.org
 - yande.re
+- e926.net
+- sakugabooru.com
+
+This wiki was made to explain how to use the library.
+Examples are available on the [README](https://github.com/Xwilarg/BooruSharp/blob/master/README.md)
