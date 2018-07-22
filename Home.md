@@ -12,6 +12,9 @@ BooruSharp currently handle the following websites:
 - yande.re
 - e926.net
 - sakugabooru.com
+- xbooru.com
+- furry.booru.org
+- realbooru.com
 
 If you are not sure which one to choose you might as well just use Gelbooru since it's the one having the more images.
 
