@@ -9,6 +9,9 @@ new BooruSharp.Booru.Safebooru();
 new BooruSharp.Booru.Yandere();
 new BooruSharp.Booru.E926();
 new BooruSharp.Booru.Sakugabooru();
+new BooruSharp.Booru.Xbooru();
+new BooruSharp.Furrybooru();
+new BooruSharp.Realbooru();
 ```
 
 Each of these Booru have their specifities, here's a quick list explaning the main differencies of each ones (Please make note that this is note an official list and that each websites still have their own rules):
@@ -21,3 +24,6 @@ Each of these Booru have their specifities, here's a quick list explaning the ma
 - Yandere: Contain all kind of content
 - E926: Safe version of E621
 - Sakugabooru: Anime gifs/webms/mp4s
+- Xbooru: Contain all kind of content
+- Furrybooru: Contain anthro-related images
+- Realbooru: Contain images of real persons
