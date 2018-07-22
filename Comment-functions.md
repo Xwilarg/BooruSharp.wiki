@@ -6,6 +6,10 @@ GetComment return an array of comment given a post ID. If there is no comment th
 ```Cs
 Task<Search.Comment.SearchResult[]> GetComment(int postId)
 ```
+GetLastComment return an array of the last comments published on the Booru
+```Cs
+Task<Search.Comment.SearchResult[]> GetLastComment()
+```
 
 BooruSharp.Comment.SearchResult is a structure containing the following datas:
 
