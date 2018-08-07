@@ -6,6 +6,11 @@ Task<Search.Tag.SearchResult> GetTag(string name);
 Task<Search.Tag.SearchResult> GetTag(int id);
 ```
 
+GetTags return all tags similar to the one given (on some Booru, it may only return the tag with the exact name)
+```Cs
+Task<Search.Tag.SearchResult[]> GetTags(string name);
+```
+
 BooruSharp.Tag.SearchResult is a structure containing the following datas:
 
 - uint id: ID of the tag
