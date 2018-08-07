@@ -4,7 +4,7 @@ The following information allow you to interact with the related tags from the B
 
 GetRelated return an array of tags related to the one given. The first element of the array is the tag given.
 ```Cs
-Task<Search.Related.SearchResult[]> GetRelated(string tag)
+Task<Search.Related.SearchResult[]> GetRelated(string tag);
 ```
 
 BooruSharp.Related.SearchResult is a structure containing the following datas:
