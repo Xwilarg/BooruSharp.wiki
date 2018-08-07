@@ -4,7 +4,7 @@ The following information allow you to interact with the wiki from the Booru web
 
 GetWiki return the description of a tag
 ```Cs
-Task<Search.Wiki.SearchResult> GetWiki(string query)
+Task<Search.Wiki.SearchResult> GetWiki(string query);
 ```
 
 BooruSharp.Wikia.SearchResult is a structure containing the following datas:
