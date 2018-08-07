@@ -1,19 +1,19 @@
 HaveRelatedAPI return if the Booru have access to the tag related API
 ```Cs
-bool HaveRelatedAPI()
+bool HaveRelatedAPI();
 ```
 
 HaveWikiAPI return if the Booru have access to the wiki API
 ```Cs
-bool HaveWikiAPI()
+bool HaveWikiAPI();
 ```
 
 HaveCommentAPI return if the Booru have access to the comment API
 ```Cs
-bool HaveCommentAPI()
+bool HaveCommentAPI();
 ```
 
 HaveTagByIdAPI return if the Booru can search tags by id
 ```Cs
-bool HaveTagByIdAPI()
+bool HaveTagByIdAPI();
 ```
