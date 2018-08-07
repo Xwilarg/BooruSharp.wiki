@@ -10,8 +10,10 @@ new BooruSharp.Booru.Yandere();
 new BooruSharp.Booru.E926();
 new BooruSharp.Booru.Sakugabooru();
 new BooruSharp.Booru.Xbooru();
-new BooruSharp.Furrybooru();
-new BooruSharp.Realbooru();
+new BooruSharp.Booru.Furrybooru();
+new BooruSharp.Booru.Realbooru();
+new BooruSharp.Booru.Atfbooru();
+new BooruSharp.Booru.DanbooruDonmai();
 ```
 
 Each of these Booru have their specifities, here's a quick list explaning the main differencies of each ones (Please make note that this is note an official list and that each websites still have their own rules):
@@ -27,3 +29,5 @@ Each of these Booru have their specifities, here's a quick list explaning the ma
 - Xbooru: Contain all kind of content
 - Furrybooru: Contain anthro-related images
 - Realbooru: Contain images of real persons
+- Atfbooru: Contain all kind of content
+- Danbooru Donmai: Contain all kind of content
