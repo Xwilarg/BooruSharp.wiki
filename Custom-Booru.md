@@ -1,11 +1,11 @@
 If you want to use a Booru that isn't listed before, you can also instantiate a CustomBooru
 For example, let's say we want to create a custom Booru using Gelbooru website:
 ```Cs
-new BooruSharp.Booru.Custom.CustomBooru("gelbooru.com", UrlFormat.indexPhp, 20000, BooruOptions.noWiki, BooruOptions.noRelated);
+new BooruSharp.Booru.Custom.CustomBooru("gelbooru.com", UrlFormat.indexPhp, true, 20000, BooruOptions.noWiki, BooruOptions.noRelated);
 ```
 The first argument must be the link to the domain name of the Booru.
 
-The second argument is UrlFormat.indexPhp or UrlFormat.postIndexXml.
+The second argument is UrlFormat.indexPhp, UrlFormat.postIndexXml or UrlFormat.danbooru.
 It tell what the link to the API is.
 
 The third argument is the number of image max.
