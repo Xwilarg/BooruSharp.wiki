@@ -14,6 +14,8 @@
 
 [[General functions]]
 
+[[Exceptions thrown]]
+
 [[Post functions]]
 
 [[Tag functions]]
