@@ -12,9 +12,9 @@
 
 # Search functions
 
-[[General functions]]
-
 [[Exceptions thrown]]
+
+[[General functions]]
 
 [[Post functions]]
 
