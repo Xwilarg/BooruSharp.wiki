@@ -1,7 +1,7 @@
 If you want to use a Booru that isn't listed before, you can also instantiate a CustomBooru
 For example, let's say we want to create a custom Booru using Gelbooru website:
 ```Cs
-new BooruSharp.Booru.Custom.CustomBooru("gelbooru.com", UrlFormat.indexPhp, true, 20000, BooruOptions.noWiki, BooruOptions.noRelated);
+new BooruSharp.Booru.Custom.CustomBooru("gelbooru.com", UrlFormat.indexPhp, 20000, BooruOptions.noWiki, BooruOptions.noRelated);
 ```
 The first argument must be the link to the domain name of the Booru.
 
