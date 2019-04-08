@@ -2,6 +2,8 @@
 
 [[Home]]
 
+# Using Boorus
+
 [[Creating a new Booru]]
 
 [[Optional Authentification (E621/E926)]]
