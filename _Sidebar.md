@@ -4,6 +4,8 @@
 
 [[Creating a new Booru]]
 
+[[Optional Authentification (E621/E926)]]
+
 [[Custom Booru]]
 
 # Search functions
