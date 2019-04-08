@@ -17,3 +17,8 @@ HaveTagByIdAPI return if the Booru can search tags by id
 ```Cs
 bool HaveTagByIdAPI();
 ```
+
+CheckAvailability() return if the Booru is currently available (throw a System.HttpRequestException if isn't)
+```Cs
+void CheckAvailability()
+```
