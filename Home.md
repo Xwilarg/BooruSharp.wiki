@@ -3,6 +3,7 @@ Welcome to the BooruSharp wiki!
 BooruSharp is a C# library allowing you to get images from Booru websites.
 BooruSharp currently handle the following websites:
 
+- booru.allthefallen.moe
 - danbooru.donmai.us
 - e621.net
 - e926.net
