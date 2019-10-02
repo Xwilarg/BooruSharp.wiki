@@ -1,4 +1,4 @@
-The following information allow you to interact with the comments from the Booru websites
+The following information allows you to interact with the comments from the Booru websites
 
 (Please make not that feature isn't available for all Booru.)
 
@@ -11,7 +11,7 @@ GetLastComment return an array of the last comments published on the Booru
 Task<Search.Comment.SearchResult[]> GetLastComment();
 ```
 
-BooruSharp.Comment.SearchResult is a structure containing the following datas:
+BooruSharp.Comment.SearchResult is a structure containing the following data:
 
 - uint commentId: The ID of the comment
 - uint postId: The ID of the post the comment is related to
