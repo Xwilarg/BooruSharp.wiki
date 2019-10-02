@@ -6,12 +6,12 @@ new BooruSharp.Booru.Custom.CustomBooru("gelbooru.com", UrlFormat.indexPhp, 2000
 The first argument must be the link to the domain name of the Booru.
 
 The second argument is UrlFormat.indexPhp, UrlFormat.postIndexXml or UrlFormat.danbooru.
-It tell what the link to the API is.
+It tells what the link to the API is.
 
-The third argument is the number of image max.
+The third argument is the number of images max.
 For example in Gelbooru, going further than the image 20000 in the API would result in an error, even if there are way more images available. It must be set to null if there is no maximum.
 
-The others arguments are the options for the Booru:
+The other arguments are the options for the Booru:
 - BooruOptions.useHttp: The Booru don't accept https and must be accessed through http
 - BooruOptions.noWiki: The Booru don't have a wiki API
 - BooruOptions.noRelated: The Booru don't have a tag related API
