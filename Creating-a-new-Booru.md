@@ -15,7 +15,7 @@ new BooruSharp.Booru.Realbooru();
 new BooruSharp.Booru.DanbooruDonmai();
 ```
 
-Each of these Booru have their specifities, here's a quick list explaning the main differencies of each ones (Please make note that this is not an official list and that each websites still have their own rules):
+Each of these Booru have their specificities, here's a quick list explaining the main differences of each one (Please make note that this is not an official list and that each website still has their own rules):
 - E621: Contain anthro-related images
 - Gelbooru: Contain all kind of content (Must be drawn by Japanese artists)
 - Konachan: Contain anime wallpaper (image aspect ratio > 1.15)
