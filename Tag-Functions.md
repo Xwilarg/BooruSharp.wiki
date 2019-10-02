@@ -1,4 +1,4 @@
-The following information allow you to interact with the posts from the Booru websites
+The following information allows you to interact with the posts from the Booru websites
 
 GetTag return information about a tag given it's name or it's ID (Please make not that searching by id isn't available for all Booru.)
 ```Cs
@@ -11,7 +11,7 @@ GetTags return all tags similar to the one given (on some Booru, it may only ret
 Task<Search.Tag.SearchResult[]> GetTags(string name);
 ```
 
-BooruSharp.Tag.SearchResult is a structure containing the following datas:
+BooruSharp.Tag.SearchResult is a structure containing the following data:
 
 - uint id: ID of the tag
 - string name: Name of the tag
