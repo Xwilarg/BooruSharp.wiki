@@ -1,5 +1,8 @@
 Welcome to the BooruSharp wiki!
 
+## This documentation is for the version 1.4.8 and below. For version 2.0.0 please see [https://boorusharp.zirk.eu/](https://boorusharp.zirk.eu/).
+## If you are coming from version 1.4.8 and want to move your program to version 2.0.0, you can see the [transition guide](https://boorusharp.zirk.eu/transition.html).
+
 BooruSharp is a C# library allowing you to get images from Booru websites.
 BooruSharp currently handle the following websites:
 
